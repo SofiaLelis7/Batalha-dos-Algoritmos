@@ -1,0 +1,91 @@
+Tamanho;Tipo;Algoritmo;Tempo_Medio_ns;Comparacoes_Medias;Movimentacoes_Medias;Status
+100;Aleatório;BubbleSort;397350;4947;2458;Executado
+100;Aleatório;InsertionSort;168425;2552;2557;Executado
+100;Aleatório;SelectionSort;252675;4950;96;Executado
+100;Aleatório;MergeSort;163800;540;1344;Executado
+100;Aleatório;QuickSort;72650;821;178;Executado
+100;Ordenado;BubbleSort;7050;99;0;Executado
+100;Ordenado;InsertionSort;9300;99;99;Executado
+100;Ordenado;SelectionSort;228725;4950;0;Executado
+100;Ordenado;MergeSort;14125;356;1344;Executado
+100;Ordenado;QuickSort;6025;606;63;Executado
+100;Invertido;BubbleSort;604900;4950;4950;Executado
+100;Invertido;InsertionSort;314050;4950;5049;Executado
+100;Invertido;SelectionSort;279750;4950;50;Executado
+100;Invertido;MergeSort;23675;316;1344;Executado
+100;Invertido;QuickSort;12525;610;112;Executado
+1000;Aleatório;BubbleSort;4699100;498797;247326;Executado
+1000;Aleatório;InsertionSort;1782600;248318;248325;Executado
+1000;Aleatório;SelectionSort;3100750;499500;989;Executado
+1000;Aleatório;MergeSort;1728125;8735;19952;Executado
+1000;Aleatório;QuickSort;259475;14578;2558;Executado
+1000;Ordenado;BubbleSort;34600;999;0;Executado
+1000;Ordenado;InsertionSort;113250;999;999;Executado
+1000;Ordenado;SelectionSort;1226150;499500;0;Executado
+1000;Ordenado;MergeSort;1646825;5044;19952;Executado
+1000;Ordenado;QuickSort;67425;9009;511;Executado
+1000;Invertido;BubbleSort;5896475;499500;499500;Executado
+1000;Invertido;InsertionSort;4522275;499500;500499;Executado
+1000;Invertido;SelectionSort;1483575;499500;500;Executado
+1000;Invertido;MergeSort;100775;4932;19952;Executado
+1000;Invertido;QuickSort;32850;9016;1010;Executado
+5000;Aleatório;BubbleSort;54014350;12488320;6261641;Executado
+5000;Aleatório;InsertionSort;9906375;6266629;6266640;Executado
+5000;Aleatório;SelectionSort;20206900;12497500;4987;Executado
+5000;Aleatório;MergeSort;749675;55188;123616;Executado
+5000;Aleatório;QuickSort;761650;79646;15745;Executado
+5000;Ordenado;BubbleSort;6750;4999;0;Executado
+5000;Ordenado;InsertionSort;13475;4999;4999;Executado
+5000;Ordenado;SelectionSort;24370150;12497500;0;Executado
+5000;Ordenado;MergeSort;482850;32004;123616;Executado
+5000;Ordenado;QuickSort;186725;57726;2952;Executado
+5000;Invertido;BubbleSort;31013150;12497500;12497500;Executado
+5000;Invertido;InsertionSort;30040775;12497500;12502499;Executado
+5000;Invertido;SelectionSort;23094500;12497500;2500;Executado
+5000;Invertido;MergeSort;471825;29804;123616;Executado
+5000;Invertido;QuickSort;213025;57738;5452;Executado
+10000;Aleatório;BubbleSort;242391575;49991430;24984966;Executado
+10000;Aleatório;InsertionSort;42886725;24994959;24994965;Executado
+10000;Aleatório;SelectionSort;63627800;49995000;9988;Executado
+10000;Aleatório;MergeSort;1657150;120539;267232;Executado
+10000;Aleatório;QuickSort;1669200;183569;33507;Executado
+10000;Ordenado;BubbleSort;6775;9999;0;Executado
+10000;Ordenado;InsertionSort;21300;9999;9999;Executado
+10000;Ordenado;SelectionSort;71995775;49995000;0;Executado
+10000;Ordenado;MergeSort;896125;69008;267232;Executado
+10000;Ordenado;QuickSort;328050;125439;5904;Executado
+10000;Invertido;BubbleSort;130228475;49995000;49995000;Executado
+10000;Invertido;InsertionSort;55203275;49995000;50004999;Executado
+10000;Invertido;SelectionSort;66714350;49995000;5000;Executado
+10000;Invertido;MergeSort;612125;64608;267232;Executado
+10000;Invertido;QuickSort;186025;125452;10904;Executado
+50000;Aleatório;BubbleSort;5515022700;1249879297;624960058;Executado
+50000;Aleatório;InsertionSort;579112275;625010051;625010057;Executado
+50000;Aleatório;SelectionSort;1430120975;1249975000;49991;Executado
+50000;Aleatório;MergeSort;7319300;718018;1568928;Executado
+50000;Aleatório;QuickSort;5967125;1063126;196117;Executado
+50000;Ordenado;BubbleSort;56575;49999;0;Executado
+50000;Ordenado;InsertionSort;124325;49999;49999;Executado
+50000;Ordenado;SelectionSort;1453722425;1249975000;0;Executado
+50000;Ordenado;MergeSort;2245925;401952;1568928;Executado
+50000;Ordenado;QuickSort;832750;750015;32767;Executado
+50000;Invertido;BubbleSort;2617732550;1249975000;1249975000;Executado
+50000;Invertido;InsertionSort;1149796575;1249975000;1250024999;Executado
+50000;Invertido;SelectionSort;1395689025;1249975000;25000;Executado
+50000;Invertido;MergeSort;2619575;382512;1568928;Executado
+50000;Invertido;QuickSort;915150;750028;57766;Executado
+100000;Aleatório;BubbleSort;;;;Não executado
+100000;Aleatório;InsertionSort;;;;Não executado
+100000;Aleatório;SelectionSort;;;;Não executado
+100000;Aleatório;MergeSort;16646625;1536497;3337856;Executado
+100000;Aleatório;QuickSort;12228350;2281490;420084;Executado
+100000;Ordenado;BubbleSort;;;;Não executado
+100000;Ordenado;InsertionSort;;;;Não executado
+100000;Ordenado;SelectionSort;;;;Não executado
+100000;Ordenado;MergeSort;13579525;853904;3337856;Executado
+100000;Ordenado;QuickSort;3772600;1600016;65535;Executado
+100000;Invertido;BubbleSort;;;;Não executado
+100000;Invertido;InsertionSort;;;;Não executado
+100000;Invertido;SelectionSort;;;;Não executado
+100000;Invertido;MergeSort;9081500;815024;3337856;Executado
+100000;Invertido;QuickSort;2806825;1600030;115534;Executado
